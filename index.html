@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Ninoshka</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #2E86C1;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    h1 { margin: 0; }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      height: 200px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+    button {
+      background: #2E86C1;
+      color: white;
+      border: none;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1A5276;
+    }
+    #carrito {
+      background: white;
+      padding: 1rem;
+      margin: 2rem auto;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    #carrito ul {
+      list-style: none;
+      padding: 0;
+    }
+    #carrito li {
+      padding: 5px 0;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #carrito li button {
+      background: red;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      padding: 4px 8px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2E86C1;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Productos - Ninoshka</h1>
+    <p>Selecciona tus productos y agrégalos al carrito</p>
+  </header>
+
+  <section class="productos">
+    <div class="card">
+      <img src="https://ninoshka.com.gt/wp-content/uploads/2021/11/leche-lactolanda.jpg" alt="Leche Lactolanda">
+      <h2>Leche Lactolanda</h2>
+      <p>Q12.50</p>
+      <button onclick="agregarCarrito('Leche Lactolanda', 12.5)">Agregar al carrito</button>
+    </div>
+    <div class="card">
+      <img src="https://ninoshka.com.gt/wp-content/uploads/2021/11/suavizante-fabric-soft.jpg" alt="Suavizante Fabric Soft">
+      <h2>Suavizante Fabric Soft</h2>
+      <p>Q18.00</p>
+      <button onclick="agregarCarrito('Suavizante Fabric Soft', 18)">Agregar al carrito</button>
+    </div>
+    <div class="card">
+      <img src="https://ninoshka.com.gt/wp-content/uploads/2021/11/aceite-vegetal-aceitera.jpg" alt="Aceite Vegetal Aceitera">
+      <h2>Aceite Vegetal Aceitera</h2>
+      <p>Q25.00</p>
+      <button onclick="agregarCarrito('Aceite Vegetal Aceitera', 25)">Agregar al carrito</button>
+    </div>
+    <div class="card">
+      <img src="https://ninoshka.com.gt/wp-content/uploads/2021/11/detergente-ace.jpg" alt="Detergente Ace">
+      <h2>Detergente
